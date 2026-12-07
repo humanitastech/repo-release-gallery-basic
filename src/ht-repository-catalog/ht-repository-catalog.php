@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: HT Repository Catalog
- * Plugin URI:  https://github.com/humanitastech/ht-wpgithub-basics
+ * Plugin Name: Repo Release Gallery Basic
+ * Plugin URI:  https://github.com/humanitastech/repo-release-gallery-basic
  * Description: Display public GitHub repositories in a configurable, responsive grid with caching.
  * Version:     1.1.2
  * Requires at least: 6.5

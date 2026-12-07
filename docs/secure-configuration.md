@@ -20,7 +20,7 @@ define('HTGP_BASICS_MAX_RESPONSE_SIZE', 524288);
 define('HTGP_BASICS_MAX_API_PAGE_SIZE', 5);
 ~~~
 
-With the plugin active, open **Settings → HT Repository Catalog** and enter the example values.
+With the plugin active, open **Settings → Repo Release Gallery Basic** and enter the example values.
 
 | Field | Example value |
 |---|---|

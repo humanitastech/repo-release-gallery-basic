@@ -149,7 +149,7 @@ final class HTGP_Basics_Plugin {
     }
 
     public function admin_menu() {
-        add_options_page(__('HT Repository Catalog', 'ht-repository-catalog'), __('HT Repository Catalog', 'ht-repository-catalog'), 'manage_options', 'htgp-basics-settings', array($this, 'settings_page'));
+        add_options_page(__('Repo Release Gallery Basic', 'ht-repository-catalog'), __('Repo Release Gallery Basic', 'ht-repository-catalog'), 'manage_options', 'htgp-basics-settings', array($this, 'settings_page'));
     }
 
     public function register_settings() {
@@ -217,7 +217,7 @@ final class HTGP_Basics_Plugin {
         }
         $settings = get_option('htgp_basics_settings', array());
         ?>
-        <div class="wrap"><h1><?php esc_html_e('HT Repository Catalog', 'ht-repository-catalog'); ?></h1>
+        <div class="wrap"><h1><?php esc_html_e('Repo Release Gallery Basic', 'ht-repository-catalog'); ?></h1>
         <?php if (!$this->configuration->ready()) : ?><div class="notice notice-error"><p><?php echo esc_html(implode(' ', $this->configuration->errors())); ?></p></div><?php endif; ?>
         <form action="options.php" method="post"><?php settings_fields('htgp_basics_settings'); ?>
         <table class="form-table" role="presentation">
